@@ -1,0 +1,190 @@
+<!Doctype html>
+
+<html>
+	<head>
+		<title>Boracay</title>
+		<!--CSS-->
+		<link rel="stylesheet" type="text/css" href="style.css">
+		<!--FontAwesomeIcon-->
+		<script src="https://kit.fontawesome.com/eed007b0ff.js" crossorigin="anonymous"></script>
+	</head>
+	<body>
+		<nav class="navContainer">
+			<div class="navTitle">
+				<h1>Boracay<span id="island">Island</span></h1>
+			</div>
+			<div class="navConList">
+				<div class="navItem" id="navHide">
+					<a href="">Home</a>
+				</div>
+				<div class="navItem" id="navHide">
+					<a href="">About</a>
+				</div>
+				<div class="navItem" id="navHide">
+					<a href="">Article</a>
+				</div>
+			</div>
+			<div id="navButton" class="navHide">
+				<a href=""><button>See More</button></a>
+			</div>
+			<div id="navMenu">
+				<button onclick="showSidebar()" ><i id="navMenu" class="fa-solid fa-bars"></i></button>
+			</div>
+
+		</nav>
+		<nav class="sidebar">
+			<div class="navTitle">
+				<h1 class ="Xbutton" onclick="returnHome()"><i class="fa-solid fa-x"></i></h1>
+			</div>
+			<div class="navConList">
+				<div class="navItem">
+					<a onclick="returnHome()" href="#">Home</a>
+				</div>
+				<div class="navItem">
+					<a href="">About</a>
+				</div>
+				<div class="navItem">
+					<a href="">Article</a>
+				</div>
+			</div>
+			<div id="navButton">
+				<a href=""><button>See More</button></a>
+			</div>
+				
+
+		</nav>
+		<section class="secContainer">
+			<div class="sec1">
+				<div class="sec1Item">
+					<img src="https://images.pexels.com/photos/8430004/pexels-photo-8430004.jpeg">
+				</div>
+				<div id="sec1Item" class="sec1Item">
+					
+						<p>
+							Boracay Island: A Tropical Paradise of the Philippines
+
+						</p>
+						<p>
+							Boracay Island is one of the most beloved tourist destinations in the Philippines, known around the world for its powdery white sand beaches, crystal-clear waters, and vibrant island life. Located in the Western Visayas region, Boracay is a small island that offers an unforgettable blend of natural beauty, relaxation, adventure, and culture.
+						</p>
+						<p>The island’s most popular attraction is White Beach, a four-kilometer stretch of fine sand lined with resorts, restaurants, and shops. Its calm turquoise waters make it perfect for swimming, sunbathing, and beach walks. At sunset, the beach transforms into a magical scene with golden skies and sailing paraws (traditional boats).</p>
+
+						<p>Beyond the nightlife, Boracay also offers peaceful escapes—quiet beaches like Puka Shell Beach, scenic viewpoints, and calm coves ideal for relaxation. With its mix of natural beauty, adventure, and vibrant local culture, Boracay is a favorite destination for travelers seeking both fun and tranquility in one unforgettable island getaway 🌴✨</p>
+				</div>
+			</div>
+
+			<div class="sec2">
+				<!--Description-->
+				<div class="sec2Desc">
+					<p>Boracay is not only about relaxation—it also offers exciting activities for adventure seekers. Visitors can enjoy parasailing, scuba diving, snorkeling, kiteboarding, and island-hopping. For those who love nightlife, Boracay comes alive after dark with beachfront bars, live music, and fire dance performances.
+					</p>
+					<p>
+					Beyond its lively side, Boracay also has peaceful spots such as Puka Shell Beach, where visitors can escape crowds and enjoy a more natural setting. The island is also home to friendly locals who showcase Filipino hospitality, culture, and cuisine.
+					</p>
+					<p>
+					Whether you’re looking for adventure, romance, or pure relaxation, Boracay Island offers an unforgettable experience. Its natural beauty, vibrant atmosphere, and warm hospitality make it a must-visit destination for travelers from around the world.
+					</p>
+				</div>
+				<!--Image-->
+				<div class="sec2Img">
+					<img src="https://info.myboracayguide.com/wp-content/uploads/2023/10/Sunset-in-Boracay-Island-1024x683.webp">
+				</div>
+			</div>
+
+			<!--Section 3-->
+			<div class="sec3">
+				<div class="sec3Container">
+					<div class="sec3Img">
+						<img src="https://res.klook.com/image/upload/fl_lossy.progressive/q_auto/c_fill,w_750/blogen/2018/10/33cfb02a-%E7%A7%81%E4%BA%BA%E5%AF%BC%E8%A7%88%E6%B5%B7%E4%B8%8A%E8%B7%B3%E5%B2%9B%E6%B8%B8.jpg">
+					</div>
+					<div class="sec3Text">
+						<p>
+							Boracay Island is so popular because it offers a rare mix of **natural beauty, fun activities, and easy comfort**, all in one place. Here’s why people from all over the world love it:
+						</p>
+
+						<p>
+							World-class white sand beaches
+							White Beach is famous for its ultra-fine, powdery sand and clear blue water, often ranked among the best beaches in the world.
+						</p>
+						<p>
+							Stunning sunsets
+							Boracay sunsets are next-level—golden skies reflected on calm waters make them unforgettable and very Instagram-worthy
+						</p>
+						<p>
+							Activities for everyone
+							You can relax on the beach, go island hopping, snorkel, scuba dive, try parasailing, paddleboarding, or kiteboarding—perfect for both chill travelers and adventure seekers.
+						</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<article>
+			<div class="artMainContainer">
+				<div class="artItem">
+					<img src="https://www.shutterstock.com/image-photo/cujos-keyhole-boracay-island-philippines-600nw-2520640295.jpg">
+					<button><a href="">Places</a></button>
+				</div>
+				<div class="artItem">
+					<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAxCqQ26wClQjHUw33A5yQtCQJIu4PKUyvaw&s">
+					<button><a href="">Foods</a></button>
+				</div>
+				<div class="artItem">
+					<img src="https://info.myboracayguide.com/wp-content/uploads/2024/03/Love-Boracay-Sand-Castle-1024x682.webp">
+					<button><a href="">Events</a></button>
+				</div>
+				<div class="artItem">
+					<img src="https://m.ahstatic.com/is/image/accorhotels/Philippines-Boracay-Movenpick-Resort-n-Spa-Boracay-Hotel-Beach-Drone-2023-04:3by2?wid=412&hei=275&dpr=on,2.625&qlt=75&resMode=sharp2&op_usm=0.5,0.3,2,0&iccEmbed=true&icc=sRGB">
+					<button><a href="">Hotels</a></button>
+				</div>
+				<div class="artItem">
+					<img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRa0HtqMTqj3j9SgQ_HwAeWPK56svdqGZTGnP45kJiumPDBHBgd">
+					<button><a href="">Activities</a></button>
+				</div>
+				<div class="artItem">
+					<img src="https://m.ahstatic.com/is/image/accorhotels/Philippines-Boracay-Movenpick-Resort-n-Spa-Boracay-Hotel-Beach-Drone-2023-04:3by2?wid=412&hei=275&dpr=on,2.625&qlt=75&resMode=sharp2&op_usm=0.5,0.3,2,0&iccEmbed=true&icc=sRGB">
+					<button><a href="">Hotels</a></button>
+				</div>
+				
+			</div>
+		</article>
+		<footer>
+			<div class="footerCon">
+				<div class="itemFooter">
+					<h3>About Us</h3>
+					<ul id="about">
+						<li>Beach</li>
+						<li>Foods</li>
+						<li>Event</li>
+						<li>Activities</li>
+						<li>Contact</li>
+					</ul>
+				</div>
+				<div class="itemFooter">
+					<h3>Finding Information ?</h3>
+					<p>Use the Search Bar below if you want additional information!</p>
+					<div class="SearchBTN">
+						<div>
+							<input type="text" name="" placeholder="Search">
+						</div>
+						<div>
+							<button><a  href=""><i id="searchBtn" class="fa-solid fa-magnifying-glass"></i></a></button>
+						</div>
+						
+					</div>
+					<h4>Social Media</h4>
+					<ul id="socMed">
+						<li><button><a href=""><i id="li" class="fa-brands fa-facebook"></i></a></button></li>
+						<li><button><a href=""><i id="li" class="fa-brands fa-square-instagram"></i></a></button></li>
+						<li><button><a href=""><i id="li" class="fa-brands fa-square-x-twitter"></i></a></button></li>
+						<li><button><a href=""><i id="li" class="fa-brands fa-threads"></i></a></button></li>
+					</ul>
+				</div>
+			</div>
+			<h5>All right Reservered 2026 | Boracay</h5>
+		</footer>
+		<script src="script.js">
+			
+		</script>
+	</body>
+</html>

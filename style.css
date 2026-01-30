@@ -1,0 +1,267 @@
+	*{
+	margin: 0;
+	padding: 0;
+	font-family: Roboto Condensed", sans-serif;
+
+	}	
+	/*External Font */
+	@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+	nav, .navContainer{
+		padding: 0px 50px;
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		position: sticky;
+		top: 0;
+		background-color: white;
+		
+	}
+	#island{
+		color: orangered;
+	}
+	nav, .navConList{
+		display: flex;
+	}
+	.navItem{
+		padding: 20px;
+	}
+	/* NavLink */
+	.navItem a {
+		text-decoration: none;
+		color: black;
+		
+	}
+	.navItem:hover{
+		background-color: darkgray;
+	}
+
+	/* Nav Button*/
+
+	#navButton button {
+		padding: 10px 25px;
+		background-color: grey;
+		border: none;
+		color: white;
+	}
+	/*Section Image*/
+	.sec1Item img{
+		max-width: 100%;
+		height: auto;
+		background-size: cover;
+	}
+
+	/*Section Paragraph */
+
+	.sec1Item p{
+		margin: 10px 50px;
+		line-height: 1.8;
+		text-align: justify;
+	}
+	#sec1Item{
+		padding: 50px 0px;
+	}
+	.sec2{
+		display: flex;
+		justify-content: space-between;
+		padding: 30px 50px;
+		
+	}
+	.sec2 p{
+		line-height: 1.9;
+		text-align: justify;
+		padding: 0px 20px;
+	}
+	.sec2 img{
+		width: 100%;
+		height: auto;
+		padding: 5px;
+		
+	}
+	.sec3{
+	
+
+	}
+	.sec3Container{
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		padding: 10px 50px;
+	}
+	.sec3Img img{
+		height: auto;
+		width: 100%;
+		padding: 5px;
+
+	}
+	.sec3Text{
+		line-height: 2.0;
+		text-align: justify;	
+		padding: 20px;
+
+		
+	}
+
+	/* Article */
+	article{
+		padding-top: 40px;
+		padding-bottom: 100px;
+	}
+	.artMainContainer{
+		margin: 0px 50px;
+		display: grid;
+		grid-template-columns: 2fr 2fr 2fr;
+		gap: 1px;
+	
+		
+	}
+	.artMainContainer img{
+		height: 50vh;
+		width: 100%;
+	}
+	.artMainContainer button{
+		width: 100%;
+		height: 35px;
+		background-color: blue;
+		border: none;
+		
+	}
+	.artMainContainer button a{
+		text-decoration: none;
+		color: white;
+		text-transform: uppercase;
+		font-size: 15px;
+	}
+	footer{
+		padding: 60px 50px;
+		background-color: ghostwhite;
+	}
+	.footerCon{
+		display: flex;
+		
+		justify-content: space-evenly;
+	}
+	#about li{
+			line-height: 1.8;
+			list-style: none;
+			font-size: 20px;
+	}
+	#socMed{
+		display: flex;
+	}
+	#socMed li{
+		list-style: none;
+		padding-right: 10px;
+	}
+	#socMed li button a{
+		font-size: 30px;
+	}
+	footer h3{
+		padding: 20px 0px;
+		font-size: 30px;
+	}
+	footer p{
+		padding: 15px 0px;
+	}
+	footer h4{
+		padding: 12px 0px;
+		font-size: 30px;
+	}
+	.SearchBTN{
+		display: flex;
+	}
+	.itemFooter input{
+		height: 30px;
+		width: 100%;
+	}
+	#searchBtn{
+		margin-left: 1px;
+		font-size: 30px;
+		background-color: gray;
+		color: white;
+		border: none;
+	}
+	
+	#li{
+		color: black;
+
+	}
+	#socMed button{
+		text-decoration: none;
+		border: none;
+	}
+
+	footer h5{
+		margin-top: 50px;
+		text-align: center;
+		font-size: 15px;
+	}
+
+	.sidebar{
+		position: fixed;
+		top: 0;
+		right: 0;
+		height: 100vh;
+		flex-direction: row;
+		width: 250px;
+		z-index: 999;
+		background-color: white;
+		display: none;
+		flex-direction: column;
+		align-items: flex-start;
+		justify-content: flex-start;
+
+	}
+	#navMenu {
+		font-size: 30px;
+		
+	}
+	.navMenu button a{ 
+		text-decoration: none;
+	}
+	.sidebar .navConList{
+		display: flex;
+		flex-direction: column;
+		
+	}
+	.Xbutton{
+		font-size: 30px;
+	}
+	/*Media*/
+
+	@media screen and (max-width: 600px){
+		
+		.navHide, #navHide{
+			display: none;
+		}
+		.sec2, .sec3Container{
+			flex-direction: column;
+			justify-content: center;
+			align-items: center;
+			text-align: justify;
+		}
+		
+		.artMainContainer{
+			grid-template-columns: 1fr;
+		}
+		.footerCon{
+			flex-direction: column;
+
+		}
+		.sec3Img img{
+			width: 100%;
+			height: auto;
+		}
+		.sec2 p{
+		line-height: 1.9;
+		text-align: justify;
+		padding: 0px ;
+		}
+		.sec3Text{
+		line-height: 2.0;
+		text-align: justify;	
+		padding: 0px;
+
+		
+	}
+}
